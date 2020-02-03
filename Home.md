@@ -1,6 +1,9 @@
 Welcome to the GuroMulgae wiki!
 
-##** Python pip package list **##
+**## Machine Learning and Deep Learning ##**
+http://hunkim.github.io/ml/
+
+**## Python pip package list ##**
 
 pip install numpy
 
