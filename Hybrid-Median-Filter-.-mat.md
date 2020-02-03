@@ -240,3 +240,5 @@ imshow(Acropped1);
 title('Crooped Image before filter')
     end
 end
+
+
