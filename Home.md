@@ -26,7 +26,7 @@ pip install jupyter_contrib_nbextensions
 jupyter contrib nbextension install --user
 
 
-## jupyter notebook 시작 폴더 경로 변경 ##
+**## jupyter notebook 시작 폴더 경로 변경 ##**
 jupyter notebook --generate-config
 
 ① "jupyter_notebook_config.py" 파일을 텍스트 편집기로 열기
