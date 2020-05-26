@@ -21,6 +21,8 @@ pip install pandas
 
 pip install jupyter
 
+pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install
+
 pip install jupyter_contrib_nbextensions
 
 jupyter contrib nbextension install --user
